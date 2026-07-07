@@ -1,0 +1,1316 @@
+/*==================================================
+GOOGLE FONT & RESET
+==================================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:#08111f;
+
+    color:#fff;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+
+/*==================================================
+BACKGROUND EFFECTS
+==================================================*/
+
+.bg{
+
+    position:fixed;
+
+    border-radius:50%;
+
+    filter:blur(120px);
+
+    z-index:-1;
+
+}
+
+.bg1{
+
+    width:320px;
+
+    height:320px;
+
+    background:#2F80ED;
+
+    top:-120px;
+
+    left:-120px;
+
+    opacity:.45;
+
+}
+
+.bg2{
+
+    width:360px;
+
+    height:360px;
+
+    background:#7C3AED;
+
+    bottom:-140px;
+
+    right:-120px;
+
+    opacity:.40;
+
+}
+
+.bg3{
+
+    width:250px;
+
+    height:250px;
+
+    background:#00C2FF;
+
+    top:45%;
+
+    left:42%;
+
+    opacity:.20;
+
+}
+
+
+/*==================================================
+MAIN CONTAINER
+==================================================*/
+
+.container{
+
+    width:92%;
+
+    max-width:1400px;
+
+    margin:auto;
+
+    padding:35px 0 50px;
+
+}
+
+
+/*==================================================
+SKILLCRAFT LOGO
+==================================================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:40px;
+
+}
+
+.logo i{
+
+    font-size:42px;
+
+    color:#5EB8FF;
+
+}
+
+.logo h2{
+
+    font-size:30px;
+
+    font-weight:700;
+
+    line-height:1;
+
+}
+
+.logo small{
+
+    display:block;
+
+    color:#9EB4D8;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:12px;
+
+    margin-top:4px;
+
+}
+
+
+/*==================================================
+HEADING
+==================================================*/
+
+.heading{
+
+    text-align:center;
+
+    margin-bottom:45px;
+
+}
+
+.heading i{
+
+    font-size:45px;
+
+    color:#5EB8FF;
+
+    margin-bottom:15px;
+
+}
+
+.heading h1{
+
+    font-size:62px;
+
+    font-weight:700;
+
+}
+
+.heading h1 span{
+
+    color:#5EB8FF;
+
+}
+
+.heading p{
+
+    margin-top:12px;
+
+    color:#B4C5E4;
+
+    letter-spacing:5px;
+
+    font-size:15px;
+
+}
+
+
+/*==================================================
+HEADING UNDERLINE
+==================================================*/
+
+.heading::after{
+
+    content:"";
+
+    width:120px;
+
+    height:4px;
+
+    display:block;
+
+    margin:22px auto 0;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+        90deg,
+        #58C1FF,
+        #865DFF
+    );
+
+}
+/*==================================================
+STOPWATCH LAYOUT
+==================================================*/
+
+.stopwatch-layout{
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:30px;
+
+}
+
+
+/*==================================================
+TIMER CARD
+==================================================*/
+
+.timer-card{
+
+    flex:3;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:40px;
+
+    box-shadow:
+        0 20px 40px rgba(0,0,0,.35);
+
+    transition:.35s ease;
+
+}
+
+.timer-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+        0 25px 50px rgba(0,0,0,.45),
+        0 0 30px rgba(94,184,255,.18);
+
+}
+
+
+/*==================================================
+TIME DISPLAY
+==================================================*/
+
+.time-display{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    flex-wrap:wrap;
+
+}
+
+
+/*==================================================
+TIME BOX
+==================================================*/
+
+.time-box{
+
+    width:155px;
+
+    height:155px;
+
+    border-radius:22px;
+
+    background:linear-gradient(
+
+        180deg,
+
+        rgba(255,255,255,.09),
+
+        rgba(255,255,255,.04)
+
+    );
+
+    border:1px solid rgba(255,255,255,.08);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.35s;
+
+}
+
+.time-box:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#58C1FF;
+
+    box-shadow:
+
+    0 0 25px rgba(88,193,255,.25);
+
+}
+
+
+/*==================================================
+TIME NUMBER
+==================================================*/
+
+.time-box h2{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    color:#fff;
+
+    text-shadow:
+
+    0 0 15px rgba(88,193,255,.30);
+
+}
+
+
+/*==================================================
+TIME LABEL
+==================================================*/
+
+.time-box span{
+
+    margin-top:12px;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+
+    color:#AFC3E3;
+
+    text-transform:uppercase;
+
+}
+
+
+/*==================================================
+MILLISECONDS
+==================================================*/
+
+.milliseconds{
+
+    width:185px;
+
+}
+
+.milliseconds h2{
+
+    font-size:46px;
+
+    color:#66C5FF;
+
+}
+
+.milliseconds span{
+
+    color:#66C5FF;
+
+}
+
+
+/*==================================================
+SEPARATOR
+==================================================*/
+
+.separator{
+
+    font-size:58px;
+
+    font-weight:700;
+
+    color:#58C1FF;
+
+    text-shadow:
+
+    0 0 12px rgba(88,193,255,.40);
+
+}
+
+
+/*==================================================
+ACTIVE TIMER
+==================================================*/
+
+.timer-card.active{
+
+    border-color:#58C1FF;
+
+    box-shadow:
+
+        0 0 35px rgba(88,193,255,.20),
+
+        0 20px 40px rgba(0,0,0,.40);
+
+}
+/*==================================================
+CONTROLS
+==================================================*/
+
+.controls{
+
+    margin-top:45px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:18px;
+
+}
+
+
+/*==================================================
+COMMON BUTTON
+==================================================*/
+
+.btn{
+
+    width:165px;
+
+    height:58px;
+
+    border:none;
+
+    outline:none;
+
+    cursor:pointer;
+
+    border-radius:18px;
+
+    color:#fff;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    letter-spacing:.5px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.35s ease;
+
+    box-shadow:
+
+        0 12px 25px rgba(0,0,0,.30);
+
+}
+
+.btn i{
+
+    font-size:17px;
+
+}
+
+
+/*==================================================
+BUTTON SHINE EFFECT
+==================================================*/
+
+.btn::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-120%;
+
+    width:100%;
+
+    height:100%;
+
+    background:linear-gradient(
+
+        120deg,
+
+        transparent,
+
+        rgba(255,255,255,.35),
+
+        transparent
+
+    );
+
+    transition:.8s;
+
+}
+
+.btn:hover::before{
+
+    left:120%;
+
+}
+
+
+/*==================================================
+START BUTTON
+==================================================*/
+
+.start{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #16C47F,
+
+        #119D66
+
+    );
+
+}
+
+.start:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+        0 0 22px rgba(22,196,127,.45),
+
+        0 15px 30px rgba(0,0,0,.35);
+
+}
+
+
+/*==================================================
+PAUSE BUTTON
+==================================================*/
+
+.pause{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #F4A100,
+
+        #E58A00
+
+    );
+
+}
+
+.pause:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+        0 0 22px rgba(244,161,0,.45),
+
+        0 15px 30px rgba(0,0,0,.35);
+
+}
+
+
+/*==================================================
+LAP BUTTON
+==================================================*/
+
+.lap{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #3B82F6,
+
+        #2563EB
+
+    );
+
+}
+
+.lap:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+        0 0 22px rgba(59,130,246,.45),
+
+        0 15px 30px rgba(0,0,0,.35);
+
+}
+
+
+/*==================================================
+RESET BUTTON
+==================================================*/
+
+.reset{
+
+    background:linear-gradient(
+
+        135deg,
+
+        #EF4444,
+
+        #DC2626
+
+    );
+
+}
+
+.reset:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:
+
+        0 0 22px rgba(239,68,68,.45),
+
+        0 15px 30px rgba(0,0,0,.35);
+
+}
+
+
+/*==================================================
+CLICK EFFECT
+==================================================*/
+
+.btn:active{
+
+    transform:scale(.96);
+
+}
+
+
+/*==================================================
+BUTTON BORDER
+==================================================*/
+
+.btn::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    border-radius:18px;
+
+    border:1px solid rgba(255,255,255,.12);
+
+    pointer-events:none;
+
+}
+
+
+/*==================================================
+ICON ANIMATION
+==================================================*/
+
+.btn:hover i{
+
+    animation:buttonBounce .5s ease;
+
+}
+
+@keyframes buttonBounce{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    30%{
+
+        transform:translateY(-5px);
+
+    }
+
+    60%{
+
+        transform:translateY(3px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+/*==================================================
+LAP CARD
+==================================================*/
+
+.lap-card{
+
+    flex:1;
+
+    min-width:340px;
+
+    max-width:360px;
+
+    height:520px;
+
+    background:rgba(255,255,255,.06);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:28px;
+
+    padding:25px;
+
+    box-shadow:
+
+        0 20px 40px rgba(0,0,0,.35);
+
+    transition:.35s ease;
+
+}
+
+.lap-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+
+        0 25px 50px rgba(0,0,0,.45),
+
+        0 0 25px rgba(88,193,255,.15);
+
+}
+
+
+/*==================================================
+LAP HEADER
+==================================================*/
+
+.lap-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding-bottom:18px;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    margin-bottom:20px;
+
+}
+
+.lap-header h3{
+
+    font-size:20px;
+
+    font-weight:600;
+
+    color:#ffffff;
+
+}
+
+.lap-header h3 i{
+
+    color:#58C1FF;
+
+    margin-right:10px;
+
+}
+
+
+/*==================================================
+LAP LIST
+==================================================*/
+
+#lapList{
+
+    list-style:none;
+
+    height:430px;
+
+    overflow-y:auto;
+
+    padding-right:8px;
+
+}
+
+
+/*==================================================
+CUSTOM SCROLLBAR
+==================================================*/
+
+#lapList::-webkit-scrollbar{
+
+    width:6px;
+
+}
+
+#lapList::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+#lapList::-webkit-scrollbar-thumb{
+
+    background:#58C1FF;
+
+    border-radius:50px;
+
+}
+
+
+/*==================================================
+LAP ITEM
+==================================================*/
+
+#lapList li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:15px 18px;
+
+    margin-bottom:15px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:15px;
+
+    transition:.35s;
+
+}
+
+#lapList li:hover{
+
+    transform:translateX(6px);
+
+    border-color:#58C1FF;
+
+    box-shadow:
+
+        0 0 20px rgba(88,193,255,.20);
+
+}
+
+
+/*==================================================
+LAP LABEL
+==================================================*/
+
+#lapList li span:first-child{
+
+    color:#67C5FF;
+
+    font-weight:600;
+
+}
+
+
+/*==================================================
+LAP TIME
+==================================================*/
+
+#lapList li span:last-child{
+
+    color:#ffffff;
+
+    font-weight:500;
+
+    letter-spacing:.5px;
+
+}
+
+
+/*==================================================
+EMPTY STATE
+==================================================*/
+
+#lapList:empty::before{
+
+    content:"No lap times recorded";
+
+    display:block;
+
+    text-align:center;
+
+    color:#9EB4D8;
+
+    margin-top:180px;
+
+    font-size:15px;
+
+    letter-spacing:1px;
+
+}
+/*==================================================
+FOOTER
+==================================================*/
+
+footer{
+
+    margin-top:40px;
+
+    text-align:center;
+
+}
+
+footer p{
+
+    color:#B8C7E5;
+
+    font-size:15px;
+
+    letter-spacing:.5px;
+
+}
+
+footer span{
+
+    color:#58C1FF;
+
+    font-weight:600;
+
+}
+
+
+/*==================================================
+FLOATING ANIMATION
+==================================================*/
+
+@keyframes floating{
+
+    0%{
+
+        transform:translateY(0px);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0px);
+
+    }
+
+}
+
+.timer-card,
+.lap-card{
+
+    animation:floating 5s ease-in-out infinite;
+
+}
+
+
+/*==================================================
+FADE UP ANIMATION
+==================================================*/
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.logo,
+.heading,
+.stopwatch-layout,
+footer{
+
+    animation:fadeUp .9s ease;
+
+}
+
+
+/*==================================================
+TABLET RESPONSIVE
+==================================================*/
+
+@media(max-width:1100px){
+
+    .stopwatch-layout{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .timer-card{
+
+        width:100%;
+
+    }
+
+    .lap-card{
+
+        width:100%;
+
+        max-width:900px;
+
+        min-width:100%;
+
+        height:auto;
+
+    }
+
+    #lapList{
+
+        height:280px;
+
+    }
+
+}
+
+
+/*==================================================
+MOBILE RESPONSIVE
+==================================================*/
+
+@media(max-width:768px){
+
+    .container{
+
+        width:95%;
+
+        padding:20px 0;
+
+    }
+
+    .logo{
+
+        justify-content:center;
+
+        margin-bottom:30px;
+
+    }
+
+    .heading h1{
+
+        font-size:44px;
+
+    }
+
+    .heading p{
+
+        letter-spacing:3px;
+
+        font-size:13px;
+
+    }
+
+    .time-display{
+
+        gap:12px;
+
+    }
+
+    .time-box{
+
+        width:120px;
+
+        height:120px;
+
+    }
+
+    .time-box h2{
+
+        font-size:40px;
+
+    }
+
+    .milliseconds{
+
+        width:150px;
+
+    }
+
+    .milliseconds h2{
+
+        font-size:34px;
+
+    }
+
+    .separator{
+
+        font-size:34px;
+
+    }
+
+    .controls{
+
+        gap:12px;
+
+    }
+
+    .btn{
+
+        width:180px;
+
+    }
+
+}
+
+
+/*==================================================
+SMALL MOBILE
+==================================================*/
+
+@media(max-width:520px){
+
+    .heading h1{
+
+        font-size:34px;
+
+    }
+
+    .heading p{
+
+        letter-spacing:2px;
+
+        font-size:12px;
+
+    }
+
+    .time-display{
+
+        flex-direction:column;
+
+    }
+
+    .separator{
+
+        display:none;
+
+    }
+
+    .time-box{
+
+        width:100%;
+
+        max-width:260px;
+
+        height:95px;
+
+    }
+
+    .time-box h2{
+
+        font-size:34px;
+
+    }
+
+    .milliseconds{
+
+        width:100%;
+
+        max-width:260px;
+
+    }
+
+    .controls{
+
+        flex-direction:column;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+    }
+
+    .lap-card{
+
+        min-width:100%;
+
+        padding:20px;
+
+    }
+
+    #lapList{
+
+        height:220px;
+
+    }
+
+}
+
+
+/*==================================================
+SMOOTH TRANSITIONS
+==================================================*/
+
+*{
+
+    transition:
+
+        background .3s,
+
+        color .3s,
+
+        border-color .3s,
+
+        box-shadow .3s,
+
+        transform .3s;
+
+}

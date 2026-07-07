@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>SkillTimer | Professional Stopwatch</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!--==============================
+        Background
+    ==============================-->
+
+    <div class="bg bg1"></div>
+
+    <div class="bg bg2"></div>
+
+    <div class="bg bg3"></div>
+
+    <!--==============================
+        Main Container
+    ==============================-->
+
+    <main class="container">
+
+        <!--==============================
+            SkillCraft Logo
+        ==============================-->
+
+        <div class="logo">
+
+            <i class="fa-solid fa-laptop-code"></i>
+
+            <div>
+
+                <h2>SkillCraft</h2>
+
+                <small>Technology</small>
+
+            </div>
+
+        </div>
+
+        <!--==============================
+            Heading
+        ==============================-->
+
+        <section class="heading">
+
+            <i class="fa-solid fa-stopwatch"></i>
+
+            <h1>
+
+                <span>Skill</span>Timer
+
+            </h1>
+
+            <p>
+
+                PROFESSIONAL STOPWATCH
+
+            </p>
+
+        </section>
+
+        <!--==============================
+            Stopwatch Layout
+        ==============================-->
+
+        <div class="stopwatch-layout">
+
+            <!--==============================
+                Stopwatch Card
+            ==============================-->
+
+            <section class="timer-card">
+
+                <div class="time-display">
+
+                    <div class="time-box">
+
+                        <h2 id="hours">00</h2>
+
+                        <span>Hours</span>
+
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box">
+
+                        <h2 id="minutes">00</h2>
+
+                        <span>Minutes</span>
+
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box">
+
+                        <h2 id="seconds">00</h2>
+
+                        <span>Seconds</span>
+
+                    </div>
+
+                    <div class="separator">:</div>
+
+                    <div class="time-box milliseconds">
+
+                        <h2 id="milliseconds">000</h2>
+
+                        <span>Milliseconds</span>
+
+                    </div>
+
+                </div>
+
+                <!--==============================
+                    Buttons
+                ==============================-->
+
+                <div class="controls">
+
+                    <button id="startBtn" class="btn start">
+
+                        <i class="fa-solid fa-play"></i>
+
+                        Start
+
+                    </button>
+
+                    <button id="pauseBtn" class="btn pause">
+
+                        <i class="fa-solid fa-pause"></i>
+
+                        Pause
+
+                    </button>
+                                        <button id="lapBtn" class="btn lap">
+
+                        <i class="fa-solid fa-flag"></i>
+
+                        Lap
+
+                    </button>
+
+                    <button id="resetBtn" class="btn reset">
+
+                        <i class="fa-solid fa-rotate-left"></i>
+
+                        Reset
+
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!--==============================
+                Lap Times Card
+            ==============================-->
+
+            <section class="lap-card">
+
+                <div class="lap-header">
+
+                    <h3>
+
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+
+                        Lap Times
+
+                    </h3>
+
+                </div>
+
+                <ul id="lapList">
+
+                </ul>
+
+            </section>
+
+        </div>
+
+        <!--==============================
+            Footer
+        ==============================-->
+
+        <footer>
+
+            <p>
+
+                Time is valuable.
+
+                <span>Track it.</span>
+
+                Master it.
+
+            </p>
+
+        </footer>
+
+    </main>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
